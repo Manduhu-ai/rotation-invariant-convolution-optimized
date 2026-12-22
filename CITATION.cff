@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below."
+type: software
+title: "Rotation-invariant convolution with up to 16 rotations, optimized in CUDA"
+abstract: "A 3×3 convolution whose output is the maximum or the average over 4, 8, 12 or 16 rotations of its filters. It is a PyTorch extension built from fused Tensor Core kernels."
+authors:
+  - given-names: Manduhu
+    family-names: Manduhu
+repository-code: "https://github.com/Manduhu-ai/rotation-invariant-convolution-optimized"
+url: "https://doi.org/10.1109/TGRS.2026.3664979"
+license: Apache-2.0
+keywords:
+  - rotation-invariance
+  - convolution
+  - cuda
+  - pytorch
+  - gpu
+  - image-segmentation
+preferred-citation:
+  type: article
+  title: "Accelerated Rotation-Invariant Convolution for UAV Image Segmentation"
+  authors:
+    - given-names: Manduhu
+      family-names: Manduhu
+    - given-names: Alexander
+      family-names: Dow
+    - given-names: Gerard
+      family-names: Dooly
+    - given-names: James
+      family-names: Riordan
+  journal: "IEEE Transactions on Geoscience and Remote Sensing"
+  volume: 64
+  start: "4404016"
+  year: 2026
+  doi: "10.1109/TGRS.2026.3664979"
